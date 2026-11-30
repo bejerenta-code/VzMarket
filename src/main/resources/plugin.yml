@@ -1,0 +1,15 @@
+name: VzMarket
+version: 1.0.0
+main: me.vzmarket.VzMarket
+api-version: '1.21'
+depend: [Vault]
+softdepend: [Essentials]
+commands:
+  vzmarket:
+    description: BlackMarket
+    usage: /vzmarket [admin|open|close|reload|info]
+permissions:
+  vzmarket.use:
+    default: true
+  vzmarket.admin:
+    default: op

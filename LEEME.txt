@@ -1,0 +1,10 @@
+VzMarket (Paper 1.21.4, Java 21). Requiere Vault y un plugin de economia.
+
+Compilar: "mvn package", o subir esta carpeta (con .github) a GitHub y
+descargar el jar desde Actions -> Artifacts.
+
+/vzmarket          abre la tienda
+/vzmarket admin    agregar, editar y eliminar items
+/vzmarket open | close | reload | info
+
+Ciclo: 30 min abierto y 4 h cerrado (config.yml).

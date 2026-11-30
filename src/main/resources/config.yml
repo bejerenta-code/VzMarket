@@ -1,0 +1,5 @@
+abierto-minutos: 30
+cerrado-minutos: 240
+# Cuantos items al azar salen en cada apertura (maximo 28).
+items-por-apertura: 7
+anunciar: true
